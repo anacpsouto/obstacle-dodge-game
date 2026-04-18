@@ -1,0 +1,30 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+.vs/
+.vscode/
+
+.gradle/
+
+# Unity cache extra
+[Ll]ibrary/PackageCache/
+
+# IDE
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+sysinfo.txt
